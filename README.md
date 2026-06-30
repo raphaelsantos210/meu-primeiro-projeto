@@ -16,3 +16,11 @@ Este projeto foi criado para aprender o fluxo de contribuição com Git e GitHub
 
 - Git
 - GitHub
+
+## Contribuindo
+
+Contribuições são bem-vindas! Sinta-se à vontade para abrir uma _issue_ ou enviar um _pull request_.
+
+## Licença
+
+Este projeto está sob a licença MIT.
